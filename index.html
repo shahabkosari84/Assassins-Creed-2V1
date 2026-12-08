@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#090909">
+  <meta name="description" content="روایت سینمایی زندگی اتزیو آئودیتوره؛ از جوانی در فلورانس تا میراث جاودانه یک استاد اساسین.">
+  <title>EZIO AUDITORE — The Legacy</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700;800;900&family=Vazirmatn:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="grain"></div>
+  <div class="cursor-glow" aria-hidden="true"></div>
+  <div class="progress-line"><span id="progressBar"></span></div>
+
+  <div class="intro-screen" id="introScreen" aria-label="مقدمه">
+    <div class="intro-mark"><span class="mark-top">ᗅ</span><span class="mark-bottom">II</span></div>
+    <p class="intro-kicker">REQUIESCAT IN PACE</p>
+    <h1>هیچ‌چیز واقعی نیست</h1>
+    <p class="intro-sub">همه‌چیز مجاز است</p>
+    <button class="enter-button" id="enterButton"><span>ورود به خاطرات</span><i>←</i></button>
+    <div class="intro-line"></div>
+  </div>
+
+  <header class="site-header" id="top">
+    <a href="#top" class="brand" aria-label="بازگشت به ابتدا"><span class="brand-symbol">ᗅ</span><span>EZIO <b>II</b></span></a>
+    <button class="menu-toggle" id="menuToggle" aria-label="باز کردن منو"><span></span><span></span></button>
+    <nav class="main-nav" id="mainNav">
+      <a href="#legacy">میراث</a><a href="#story">داستان</a><a href="#arsenal">سلاح‌ها</a><a href="#creed">عقیده</a><a href="#gallery">گالری</a>
+    </nav>
+    <a class="header-cta" href="#story">شروع روایت <span>↙</span></a>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-backdrop"></div>
+      <div class="hero-vignette"></div>
+      <div class="hero-watermark">ASSASSIN</div>
+      <div class="hero-content reveal">
+        <p class="eyebrow"><span class="red-dot"></span> یک افسانه، یک عقیده، یک میراث</p>
+        <h1>اتزیو<br><em>آئودیتوره</em></h1>
+        <p class="hero-en">EZIO AUDITORE DA FIRENZE</p>
+        <p class="hero-copy">او به دنیا نیامد تا یک افسانه باشد؛<br>افسانه از دل خاکستر خانواده‌اش متولد شد.</p>
+        <div class="hero-actions">
+          <a class="primary-button" href="#story">ورود به داستان <span>⟵</span></a>
+          <a class="text-button" href="#legacy">کشف میراث <span>⌄</span></a>
+        </div>
+      </div>
+      <div class="hero-character" data-parallax="0.12"><img src="ezio-06.webp" alt="اتزیو آئودیتوره با ردای سفید اساسین"></div>
+      <div class="hero-side-note">FIRENZE · 1476</div>
+      <div class="hero-bottom"><span>SCROLL TO DESCEND</span><span class="scroll-line"></span><span>01 / 09</span></div>
+      <div class="hero-seal">ᗅ</div>
+    </section>
+
+    <section class="quote-band" id="legacy">
+      <div class="quote-symbol">“</div>
+      <p>هیچ‌چیز واقعی نیست؛ همه‌چیز مجاز است.</p>
+      <span>— عقیده اساسین‌ها</span>
+    </section>
+
+    <section class="section intro-section">
+      <div class="section-index">01 <i>—</i> THE MAN</div>
+      <div class="intro-grid">
+        <div class="intro-image reveal">
+          <img src="ezio-02.webp" alt="نمای نزدیک اتزیو با کلاه سفید">
+          <span class="image-stamp">FIRENZE<br>1476</span>
+        </div>
+        <div class="intro-text reveal">
+          <p class="eyebrow">نامی که در تاریخ حک شد</p>
+          <h2>از یک جوان<br>تا <em>استادِ سایه‌ها</em></h2>
+          <p>اتزیو آئودیتوره دا فیرنزه، در قلب رنسانس ایتالیا چشم به جهان گشود؛ در شهری که هنر، دانش، ثروت و قدرت در کوچه‌های سنگ‌فرشش به هم گره خورده بودند. او در آغاز، نه جنگجویی آموزش‌دیده بود و نه وارث آگاه یک نبرد پنهان؛ جوانی شوخ‌طبع، مغرور، عاشق زندگی و شیفته آزادی بود.</p>
+          <p>اما پشت شکوه فلورانس، توطئه‌ای آرام نفس می‌کشید. خیانتی سیاسی، خانواده او را از هم پاشید و مسیر زندگی‌اش را برای همیشه تغییر داد. اتزیو ناگهان فهمید نام خانوادگی‌اش تنها یک میراث اشرافی نیست؛ کلیدی است به جنگی که نسل‌ها در تاریکی ادامه داشته است.</p>
+          <div class="signature">EZIO AUDITORE <span>دا فیرنزه</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="story-section" id="story">
+      <div class="story-bg"></div>
+      <div class="section story-heading reveal">
+        <div class="section-index">02 <i>—</i> THE CHRONICLES</div>
+        <p class="eyebrow">سال‌هایی که یک افسانه را ساختند</p>
+        <h2>روایتِ <em>خون و رهایی</em></h2>
+        <p class="heading-desc">این داستان، مسیر تبدیل یک جوان فلورانسی به یکی از بزرگ‌ترین استادان محفل اساسین‌هاست.</p>
+      </div>
+      <div class="timeline">
+        <article class="timeline-item reveal">
+          <div class="timeline-year">۱۴۵۹</div><div class="timeline-pin"></div>
+          <div class="timeline-card"><span class="chapter">فصل اول · ریشه‌ها</span><h3>تولد در فلورانس</h3>
+            <p>اتزیو در خانواده‌ای بانفوذ و مرفه متولد شد. پدرش، جیووانی آئودیتوره، مردی محترم و در عین حال عضوی از محفل اساسین‌ها بود؛ حقیقتی که اتزیو در کودکی از آن خبر نداشت. مادرش ماریا روحی هنردوست داشت و خواهرش کلودیا و برادرش پتروچیو بخشی از دنیای امن و پرجنب‌وجوش او بودند.</p>
+            <p>سال‌های جوانی اتزیو با رقابت، دوستی، عشق و ماجراجویی گذشت. او با لئوناردو داوینچی آشنا شد؛ دوستی‌ای که بعدها به یکی از مهم‌ترین همراهی‌های زندگی‌اش تبدیل شد.</p>
+          </div>
+        </article>
+        <article class="timeline-item reverse reveal">
+          <div class="timeline-year">۱۴۷۶</div><div class="timeline-pin"></div>
+          <div class="timeline-card"><span class="chapter">فصل دوم · سقوط</span><h3>خیانت و چوبه‌دار</h3>
+            <p>توطئه‌ای سیاسی، جیووانی و دو پسر اتزیو را به اتهام خیانت بازداشت کرد. اتزیو برای نجات خانواده‌اش تلاش کرد، اما مدارک و نفوذ دشمنان از پیش مسیر را تعیین کرده بود. پدر و برادرانش اعدام شدند و جهان آشنای او فرو ریخت.</p>
+            <p>او به همراه مادر و خواهرش از فلورانس گریخت. خشم، اندوه و احساس گناه در وجودش شعله کشید؛ اما این پایان نبود. جیووانی نشانه‌ها و ابزارهایی به جا گذاشته بود که اتزیو را به حقیقت نزدیک می‌کرد.</p>
+          </div>
+        </article>
+        <article class="timeline-item reveal">
+          <div class="timeline-year">۱۴۷۷</div><div class="timeline-pin"></div>
+          <div class="timeline-card"><span class="chapter">فصل سوم · بیداری</span><h3>ردای سفید، راه تازه</h3>
+            <p>اتزیو به ویلای خانوادگی در مونتریجونی پناه برد و با عمویش، ماریو آئودیتوره، روبه‌رو شد. ماریو راز خاندان را آشکار کرد: آن‌ها در نبردی دیرینه میان اساسین‌ها و تمپلارها نقش داشتند. اتزیو آموزش دید، با تیغه پنهان آشنا شد و فهمید انتقام شخصی‌اش تنها بخشی از نبردی بزرگ‌تر است.</p>
+            <p>او در مسیر تعقیب توطئه‌گران، از شهرهایی چون فلورانس، توسکانی و ونیز گذشت. هر مأموریت مهارتش را صیقل داد و هر حقیقت تازه، نگاهش را به عدالت و آزادی پیچیده‌تر کرد.</p>
+          </div>
+        </article>
+        <article class="timeline-item reverse reveal">
+          <div class="timeline-year">۱۴۸۰</div><div class="timeline-pin"></div>
+          <div class="timeline-card"><span class="chapter">فصل چهارم · ونیز</span><h3>شهر آب، شهر رازها</h3>
+            <p>ونیز با کانال‌های پیچ‌درپیچ، کاخ‌های باشکوه و خاندان‌های قدرتمندش به میدان تازه‌ای برای نبرد تبدیل شد. اتزیو در کنار متحدانی چون بارتولومئو، روزا و آنتونیو شبکه‌ای از مقاومت ساخت و در برابر نفوذ تمپلارها ایستاد.</p>
+            <p>در همین سال‌ها، دوستی او با لئوناردو ادامه یافت. اختراعات و دانش لئوناردو، از ابزارهای مکانیکی تا شناخت رمزها، راه‌هایی تازه پیش پای اتزیو گذاشت. او دیگر تنها یک مبارز نبود؛ رهبر و استراتژیستی در حال شکل‌گیری بود.</p>
+          </div>
+        </article>
+        <article class="timeline-item reveal">
+          <div class="timeline-year">۱۴۸۵</div><div class="timeline-pin"></div>
+          <div class="timeline-card"><span class="chapter">فصل پنجم · حقیقت</span><h3>پرده‌برداری از توطئه</h3>
+            <p>رد دشمنان سرانجام اتزیو را به رودریگو بورجیا رساند؛ مردی که قدرت سیاسی و جاه‌طلبی مذهبی را به خدمت اهداف تمپلارها گرفته بود. نبرد آن‌ها فقط رویارویی دو شمشیر نبود، بلکه برخورد دو برداشت از قدرت، نظم و آزادی انسان‌ها بود.</p>
+            <p>اتزیو در مسیرش با آثار تمدنی بسیار کهن و پیام‌هایی روبه‌رو شد که از گذشته‌ای فراتر از تاریخ شناخته‌شده بشر سخن می‌گفتند. او دریافت که پاسخ همه پرسش‌ها در انتقام خلاصه نمی‌شود.</p>
+          </div>
+        </article>
+        <article class="timeline-item reverse reveal">
+          <div class="timeline-year">۱۴۹۹</div><div class="timeline-pin"></div>
+          <div class="timeline-card"><span class="chapter">فصل ششم · پایان یک آغاز</span><h3>دروازه‌ای به سوی فردا</h3>
+            <p>سال‌ها مبارزه، اتزیو را به قلب واتیکان و رویارویی نهایی با رودریگو کشاند. او به جای آن‌که صرفاً چرخه انتقام را ادامه دهد، تصمیمی گرفت که نشان می‌داد از جوان خشمگین فلورانس فاصله گرفته است. در زیر واتیکان، با پیامی روبه‌رو شد که مخاطبش نه او، بلکه انسانی از آینده بود.</p>
+            <p>اتزیو پاسخ همه رازها را به دست نیاورد؛ اما فهمید او تنها حلقه‌ای از زنجیره‌ای طولانی است. میراثش باید فراتر از عمر خودش ادامه پیدا می‌کرد.</p>
+          </div>
+        </article>
+        <article class="timeline-item reveal">
+          <div class="timeline-year">۱۵۰۰–۱۵۰۷</div><div class="timeline-pin"></div>
+          <div class="timeline-card"><span class="chapter">فصل هفتم · استاد</span><h3>رم و بازسازی محفل</h3>
+            <p>در رم، اتزیو با قدرت خاندان بورجیا درگیر شد و محفل اساسین‌ها را از نو سازمان داد. او متحدانی گرد آورد، برج‌های نگهبانی را از سلطه دشمن آزاد کرد و به مردم شهر کمک کرد تا در برابر فساد و سرکوب بایستند.</p>
+            <p>در این دوره، اتزیو از یک مبارز مستقل به رهبری مسئول تبدیل شد. او آموخت که ساختن آینده، گاهی دشوارتر از شکست دادن دشمن است؛ زیرا آزادی بدون آگاهی و همراهی مردم دوام نمی‌آورد.</p>
+          </div>
+        </article>
+        <article class="timeline-item reverse reveal">
+          <div class="timeline-year">۱۵۱۱–۱۵۱۲</div><div class="timeline-pin"></div>
+          <div class="timeline-card"><span class="chapter">فصل هشتم · واپسین سفر</span><h3>کتابخانه مصیاف</h3>
+            <p>سال‌ها بعد، اتزیو برای یافتن کتابخانه‌ای اسرارآمیز به مصیاف سفر کرد. سرنخ‌ها او را به قسطنطنیه و رازهای قدیمی محفل رساندند. او در این سفر با سوفیا سارتر آشنا شد؛ زنی که نگاهش به زندگی، آرامشی تازه به جهان پرآشوب اتزیو آورد.</p>
+            <p>در پایان، اتزیو به کتابخانه رسید و با حقیقتی روبه‌رو شد که جست‌وجوی طولانی‌اش را به نقطه‌ای آرام رساند. او دریافت که قرار نیست تمام پاسخ‌ها را خودش حمل کند؛ گاهی وظیفه یک استاد، کنار گذاشتن شمشیر و سپردن راه به نسل بعد است.</p>
+          </div>
+        </article>
+      </div>
+      <div class="story-end reveal"><span>۱۵۱۲</span><p>یک زندگی به پایان رسید؛<br><em>اما عقیده هرگز نمی‌میرد.</em></p></div>
+    </section>
+
+    <section class="section arsenal-section" id="arsenal">
+      <div class="section-index">03 <i>—</i> THE HIDDEN ARSENAL</div>
+      <div class="arsenal-heading reveal"><div><p class="eyebrow">ابزارهای یک سایه</p><h2>مرگ، در <em>سکوت</em></h2></div><p>هر ابزار برای لحظه‌ای ساخته شده؛ هر حرکت، بخشی از یک هنر مرگبار است.</p></div>
+      <div class="arsenal-grid">
+        <article class="weapon-card reveal"><div class="weapon-number">01</div><div class="weapon-icon">⌁</div><h3>تیغه پنهان</h3><p>امضای اساسین‌ها؛ سلاحی ظریف و مرگبار که از زیر آستین بیرون می‌جهد. نماد سکوت، دقت و نزدیک‌شدن بی‌صدا به هدف.</p><span>THE HIDDEN BLADE</span></article>
+        <article class="weapon-card reveal"><div class="weapon-number">02</div><div class="weapon-icon">✣</div><h3>تیغه دوتایی</h3><p>دو ضربه در یک لحظه؛ انتخابی برای زمانی که سایه باید پیش از آن‌که دیده شود، ناپدید شده باشد.</p><span>DUAL HIDDEN BLADES</span></article>
+        <article class="weapon-card reveal"><div class="weapon-number">03</div><div class="weapon-icon">➶</div><h3>تپانچه مخفی</h3><p>فناوری و نبوغ در کنار مهارت. ابزاری تازه که با کمک طراحی‌های لئوناردو به زرادخانه اتزیو راه پیدا کرد.</p><span>HIDDEN GUN</span></article>
+        <article class="weapon-card reveal"><div class="weapon-number">04</div><div class="weapon-icon">⚔</div><h3>شمشیر و خنجر</h3><p>برای نبرد رو در رو؛ جایی که زمان‌بندی، دفاع و ضدحمله تفاوت میان پیروزی و سقوط را رقم می‌زند.</p><span>SWORD & DAGGER</span></article>
+      </div>
+    </section>
+
+    <section class="city-section">
+      <img src="ezio-09.webp" alt="نمایی از شهر فلورانس در دوران رنسانس">
+      <div class="city-overlay"></div>
+      <div class="city-caption reveal"><span>ITALY · THE RENAISSANCE</span><h2>شهری که<br><em>افسانه را پرورش داد</em></h2><p>از بام‌های فلورانس تا کانال‌های ونیز؛ هر شهر، فصلی از نبرد پنهان بود.</p></div>
+    </section>
+
+    <section class="section creed-section" id="creed">
+      <div class="section-index">04 <i>—</i> THE CREED</div>
+      <div class="creed-layout">
+        <div class="creed-copy reveal"><p class="eyebrow">سه اصل، یک راه</p><h2>عقیده‌ای فراتر<br>از <em>شمشیر</em></h2><p>عقیده اساسین‌ها دعوتی به بی‌قانونی نیست؛ یادآوری مسئولیت انسان در برابر آزادی و انتخاب است. اتزیو در طول زندگی‌اش معنای این اصول را بارها از نو فهمید.</p></div>
+        <div class="creed-rules">
+          <div class="rule reveal"><span>Ⅰ</span><div><h3>شمشیرت را به بی‌گناهان نکش</h3><p>زندگی انسان‌ها را محترم بشمار؛ قدرت، مجوز آسیب زدن به بی‌گناهان نیست.</p></div></div>
+          <div class="rule reveal"><span>Ⅱ</span><div><h3>خودت را در معرض دید قرار نده</h3><p>پنهان‌کاری فقط یک فن نیست؛ گاهی فروتنی و شناخت زمان درستِ عمل کردن است.</p></div></div>
+          <div class="rule reveal"><span>Ⅲ</span><div><h3>محفل را به خطر نینداز</h3><p>اعتماد و مسئولیت جمعی را حفظ کن؛ هیچ مبارزی بزرگ‌تر از آرمانی نیست که به آن خدمت می‌کند.</p></div></div>
+        </div>
+      </div>
+      <div class="creed-closer">NOTHING IS TRUE <span>◆</span> EVERYTHING IS PERMITTED</div>
+    </section>
+
+    <section class="gallery-section" id="gallery">
+      <div class="section gallery-heading reveal"><div class="section-index">05 <i>—</i> VISUAL ARCHIVE</div><p class="eyebrow">آرشیو خاطرات</p><h2>چهره‌های یک <em>افسانه</em></h2><p>روی هر تصویر بزن تا آن را در قاب کامل ببینی.</p></div>
+      <div class="gallery-grid">
+        <button class="gallery-item tall reveal" data-full="ezio-01.webp"><img src="ezio-01.webp" alt="پوستر اتزیو و نشان اساسینز کرید ۲"><span>THE LEGEND</span></button>
+        <button class="gallery-item reveal" data-full="ezio-03.webp"><img src="ezio-03.webp" alt="اتزیو در طرحی با الهام از دفترچه‌های داوینچی"><span>THE INVENTION</span></button>
+        <button class="gallery-item wide reveal" data-full="ezio-04.webp"><img src="ezio-04.webp" alt="اتزیو در فضایی سینمایی"><span>THE SHADOW</span></button>
+        <button class="gallery-item reveal" data-full="ezio-05.webp"><img src="ezio-05.webp" alt="اتزیو در ونیز"><span>THE CITY</span></button>
+        <button class="gallery-item reveal" data-full="ezio-07.webp"><img src="ezio-07.webp" alt="اتزیو در برابر افق شهر"><span>THE MASTER</span></button>
+        <button class="gallery-item wide reveal" data-full="ezio-08.webp"><img src="ezio-08.webp" alt="نشان سه‌گانه اساسینز کرید"><span>THE CREED</span></button>
+      </div>
+    </section>
+
+    <section class="finale">
+      <div class="finale-mark">ᗅ</div><p class="eyebrow">A LEGACY THAT NEVER FADES</p><h2>مرثیه‌ای برای<br><em>یک استاد</em></h2>
+      <p class="finale-text">اتزیو آئودیتوره تنها به خاطر دشمنانی که شکست داد به یاد نمی‌ماند؛<br>بلکه به خاطر انسان‌هایی که الهام بخشید و راهی که برای آینده باز گذاشت.</p>
+      <a href="#top" class="back-top">بازگشت به آغاز <span>↑</span></a>
+    </section>
+  </main>
+
+  <footer class="site-footer"><span>© 2026 · EZIO AUDITORE ARCHIVE</span><span>@تمام حقوق این سایت متعلق به تیم برنامه نویسی DinoWeb می‌باشد.</span><span>MADE WITH <b>◆</b> IN THE SHADOWS</span></footer>
+
+  <div class="lightbox" id="lightbox" aria-hidden="true"><button class="lightbox-close" id="lightboxClose" aria-label="بستن">×</button><img id="lightboxImage" src="" alt="نمای بزرگ تصویر"><span>CLICK ANYWHERE TO CLOSE</span></div>
+  <button class="to-top" id="toTop" aria-label="رفتن به بالا">↑</button>
+  <script src="script.js"></script>
+</body>
+</html>
